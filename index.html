@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Andrii Favorite Media</title>
+  <style>
+    body {
+      margin: 40px;
+      font-family: Arial, sans-serif;
+      background: #f7f7f7;
+      color: #222;
+    }
+
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+    }
+
+    h1 {
+      margin-bottom: 24px;
+      font-size: 28px;
+      font-weight: 700;
+    }
+
+    audio {
+      width: 100%;
+      margin-bottom: 24px;
+    }
+
+    iframe {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      height: auto;
+      border: 0;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Andrii Favorite Media</h1>
+
+    <audio controls autoplay>
+      <source src="audio.wav" type="audio/wav">
+      Your browser does not support the audio element.
+    </audio>
+
+    <iframe
+      src="https://www.youtube.com/embed/aqz-KE-bpKQ"
+      title="YouTube video player"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+      allowfullscreen>
+    </iframe>
+  </main>
+</body>
+</html>
